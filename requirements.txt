@@ -1,0 +1,19 @@
+# LangChain Core
+langchain
+langchain-core
+
+
+# Google Gemini (PaLM) Integration
+langchain-google-genai
+google-generativeai
+
+
+
+# Environment Variable Management
+python-dotenv
+
+
+
+streamlit
+pdf2image
+Pillow
